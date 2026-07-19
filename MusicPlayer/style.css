@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.player{
+    width:350px;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.player h1{
+    margin-bottom:20px;
+    color:#333;
+}
+
+#cover{
+    width:250px;
+    height:250px;
+    border-radius:15px;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+#title{
+    margin-bottom:8px;
+    color:#222;
+}
+
+#artist{
+    color:#666;
+    margin-bottom:20px;
+}
+
+#progress{
+    width:100%;
+    margin:20px 0;
+    cursor:pointer;
+}
+
+.controls{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.controls button{
+    width:60px;
+    height:60px;
+    border:none;
+    border-radius:50%;
+    font-size:22px;
+    cursor:pointer;
+    background:#007bff;
+    color:#fff;
+    transition:.3s;
+}
+
+.controls button:hover{
+    background:#0056b3;
+    transform:scale(1.1);
+}
+
+@media(max-width:450px){
+
+.player{
+    width:95%;
+}
+
+#cover{
+    width:200px;
+    height:200px;
+}
+
+}
